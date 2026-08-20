@@ -1,0 +1,53 @@
+@model Alunos
+
+<h2>Detalhes do Aluno</h2>
+<hr />
+
+<div>
+    <dl class="row">
+
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Nome)
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Nome)
+        </dd>
+
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.CPF)
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.CPF)
+        </dd>
+
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.DataNascimento)
+        </dt>
+        <dd class="col-sm-9">
+            @Model.DataNascimento.ToString("dd/MM/yyyy")
+        </dd>
+
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Curso)
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Curso)
+        </dd>
+
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Nota)
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Nota)
+        </dd>
+
+    </dl>
+</div>
+
+<a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">
+    Editar
+</a>
+
+<a asp-action="Index" class="btn btn-secondary">
+    Voltar
+</a>
